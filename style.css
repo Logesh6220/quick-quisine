@@ -1,0 +1,325 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5DC; /* Light Beige */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    padding-top: 0px; /* Ensure content does not hide behind fixed header */
+}
+
+/* Header Styling */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: background-color 0.3s, color 0.3s;
+    height: 60px; /* Adjusted header height */
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0); /* Fully transparent by default */
+    color: #fff; /* White text color */
+}
+
+header.scrolled {
+    background-color: #FFD700AA; /* Lemon Yellow */
+}
+
+header .logo {
+    height: 40px; /* Adjusted logo height to fit within the header */
+    width: auto;
+    margin-right: 10px; /* Space between logo and title */
+}
+
+header .project-title {
+    font-size: 24px;
+    margin: 0;
+}
+
+header nav .btn {
+    margin: 0 5px;
+    background-color: transparent;
+    border: 1px solid #fff; /* White border */
+    color: #fff; /* White text color */
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+header nav .btn:hover {
+    background-color: #fff; /* Background color on hover */
+    color: #333; /* Text color on hover */
+}
+
+/* Home Section */
+#home-section {
+    height: 100vh;
+    margin-top: 0; /* Remove any top margin */
+    padding: 0; /* Remove any padding */
+    position: relative;
+    overflow: hidden; /* Prevents overflow issues */
+}
+
+.carousel-inner img {
+    width: 100vw; /* Full viewport width */
+    height: calc(100vh - 60px - 25%); /* Adjust height based on header and overlay-text */
+    object-fit: cover; /* Cover the entire container */
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 25%; /* Set height as a percentage of the viewport */
+    background-color: rgba(0, 0, 0, 0.5); /* Darker background for better readability */
+    color: #fff; /* White text for contrast */
+    padding: 20px; /* Adjust padding as needed */
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.overlay-text h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.overlay-text h2 {
+    font-size: 18px;
+    font-style: italic; /* Make the subtext italic */
+    margin: 5px 0 0 0;
+}
+
+/* About Section */
+#about-section, #contact-section {
+    padding: 50px 0;
+}
+
+#contactForm .form-control {
+    border-radius: 10px;
+}
+
+#contactForm button {
+    border-radius: 20px;
+}
+
+body.dark-mode {
+    background-color: #333;
+    color: #fff;
+}
+
+body.dark-mode header nav .btn {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+body.dark-mode #about-section, 
+body.dark-mode #contact-section {
+    background-color: #444;
+    color: #fff;
+}
+
+/* General styles */
+.signup-body {
+    background-color: #f5f5dc; /* Light beige background */
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.signup-header {
+    width: 100%;
+    padding: 20px;
+    background-color: #ada576; /* Lemon yellow */
+    text-align: center;
+}
+
+.signup-header .logo img {
+    height: 40px;
+    width: auto;
+}
+
+.signup-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.signup-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.signup-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.signup-form .form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.signup-form .form-control {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.signup-btn:hover {
+    background-color: #555;
+}
+
+.login-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #333;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* General styles for login page */
+.login-body {
+    background-color: #f5f5dc; /* Light beige background */
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.login-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.login-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.login-form .form-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.login-form .form-control {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #555;
+}
+
+.signup-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #333;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Header for signup.html and login.html */
+.signup-body header,
+.login-body header {
+    background-color: #FFD700AA !important; /* Lemon Yellow */
+}
+
+/* Change Quick Quisine text color to black on login and signup pages */
+.signup-body header .project-title,
+.login-body header .project-title {
+    color: #000; /* Black text color */
+}
+
+/* Align header buttons to the right */
+header nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+
+header nav .btn {
+    margin-left: 10px; /* Add some spacing between buttons */
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 14px;
+}
+
+header nav .btn:hover {
+    background-color: #fff;
+    color: #333;
+}

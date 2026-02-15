@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Quick Quisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="signup-body">
+    <header class="signup-header">
+        <div class="logo">
+            <img src="logo.png" alt="Quick Quisine Logo">
+        </div>
+        <h1 class="project-title">Quick Quisine</h1>
+        <nav>
+            <a href="index.html" class="btn">Home</a>
+            <a href="login.html" class="btn">Login</a>
+            <a href="contact.html" class="btn">Contact Us</a>
+            <button class="btn" onclick="toggleDarkMode()">Dark Mode</button>
+        </nav>
+    </header>
+    
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+        <form class="signup-form" id="signup-form" onsubmit="handleSignUp(event)">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" class="form-control" required>
+            </div>
+            <button type="submit" class="signup-btn">Sign Up</button>
+        </form>
+        <div class="login-link">
+            <p>Already have an account? <a href="login.html">Log In</a></p>
+        </div>
+    </div>
+    
+    <script>
+        async function handleSignUp(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const username = document.getElementById('username').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            try {
+                const response = await fetch('http://localhost:3000/signup', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ username, email, password })
+                });
+
+                if (response.ok) {
+                    window.location.href = 'main.html';
+                } else {
+                    alert('Error: Could not register user');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Server could not be reached');
+            }
+        }
+    </script>
+</body>
+</html>

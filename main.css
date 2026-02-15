@@ -1,0 +1,222 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Set body styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('bg.jpg'); /* Replace with your actual image path */
+    background-size: cover;
+    background-attachment: fixed; /* Keeps the background image fixed while scrolling */
+    background-position: center;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 20px;
+}
+
+/* Header styles */
+/* Header styles */
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: transparent; /* Completely transparent */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10; /* Ensure the header stays above other elements */
+}
+
+
+.logo-title {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-right: 10px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Main styles */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    width: 100%;
+    padding-top: 100px; /* To prevent content from being hidden by the fixed header */
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+    width: 50%;
+}
+
+#search-bar {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    border: 2px solid white;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 18px;
+    outline: none;
+    padding-right: 60px;
+}
+
+#search-btn, #mic-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+/* Header styles */
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: transparent; /* Completely transparent */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10; /* Ensure the header stays above other elements */
+}
+
+/* Search bar and icons styles */
+.search-container {
+    position: relative;
+    display: flex;
+    width: 50%;
+}
+
+#search-bar {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    border: 2px solid white;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 18px;
+    outline: none;
+    padding-right: 60px;
+}
+
+#search-btn, #mic-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 24px; /* Enlarged icon size */
+}
+
+#search-btn {
+    right: 40px;
+}
+
+#mic-btn {
+    right: 10px;
+}
+
+
+
+#tags-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #ffd700; /* Lemon yellow */
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.tag i {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#proceed-btn {
+    margin-top: 30px;
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: 2px solid white;
+    background: white;
+    color: black;
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+#proceed-btn.enabled {
+    opacity: 1;
+    pointer-events: auto;
+}
+/* Add this to your main.css file */
+.recipe-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Adjust opacity as needed */
+    z-index: 999; /* Ensure it's above other elements */
+    display: none; /* Initially hidden */
+}
+
+.recipes-container {
+    display: block; /* Or flex */
+    visibility: visible;
+    opacity: 1;
+  }
+
+  
